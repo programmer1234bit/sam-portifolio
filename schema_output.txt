@@ -1,0 +1,300 @@
+--- projects SCHEMA ---
+Array
+(
+    [Field] => id
+    [Type] => int(11)
+    [Null] => NO
+    [Key] => PRI
+    [Default] => 
+    [Extra] => auto_increment
+)
+Array
+(
+    [Field] => title
+    [Type] => varchar(255)
+    [Null] => NO
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => slug
+    [Type] => varchar(255)
+    [Null] => NO
+    [Key] => UNI
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => problem_statement
+    [Type] => text
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => solution_overview
+    [Type] => text
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => system_architecture
+    [Type] => longtext
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => tech_stack
+    [Type] => longtext
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => github_url
+    [Type] => varchar(500)
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => demo_url
+    [Type] => varchar(500)
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => live_preview_url
+    [Type] => varchar(500)
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => performance_metrics
+    [Type] => longtext
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => challenges
+    [Type] => text
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => lessons_learned
+    [Type] => text
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => featured
+    [Type] => tinyint(1)
+    [Null] => YES
+    [Key] => 
+    [Default] => 0
+    [Extra] => 
+)
+Array
+(
+    [Field] => published
+    [Type] => tinyint(1)
+    [Null] => YES
+    [Key] => MUL
+    [Default] => 1
+    [Extra] => 
+)
+Array
+(
+    [Field] => author_id
+    [Type] => int(11)
+    [Null] => NO
+    [Key] => MUL
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => views
+    [Type] => int(11)
+    [Null] => YES
+    [Key] => 
+    [Default] => 0
+    [Extra] => 
+)
+Array
+(
+    [Field] => created_at
+    [Type] => datetime
+    [Null] => YES
+    [Key] => 
+    [Default] => current_timestamp()
+    [Extra] => 
+)
+Array
+(
+    [Field] => updated_at
+    [Type] => datetime
+    [Null] => YES
+    [Key] => 
+    [Default] => current_timestamp()
+    [Extra] => on update current_timestamp()
+)
+
+--- users SCHEMA ---
+Array
+(
+    [Field] => id
+    [Type] => int(11)
+    [Null] => NO
+    [Key] => PRI
+    [Default] => 
+    [Extra] => auto_increment
+)
+Array
+(
+    [Field] => username
+    [Type] => varchar(50)
+    [Null] => NO
+    [Key] => UNI
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => email
+    [Type] => varchar(100)
+    [Null] => NO
+    [Key] => UNI
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => linkedin_url
+    [Type] => varchar(255)
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => github_username
+    [Type] => varchar(100)
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => resume_url
+    [Type] => varchar(255)
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => bio
+    [Type] => text
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => engineering_philosophy
+    [Type] => text
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => password
+    [Type] => varchar(255)
+    [Null] => NO
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => created_at
+    [Type] => datetime
+    [Null] => YES
+    [Key] => 
+    [Default] => current_timestamp()
+    [Extra] => 
+)
+Array
+(
+    [Field] => reset_token
+    [Type] => varchar(255)
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => token_expiry
+    [Type] => datetime
+    [Null] => YES
+    [Key] => 
+    [Default] => 
+    [Extra] => 
+)
+Array
+(
+    [Field] => role
+    [Type] => enum('guest','user','admin')
+    [Null] => NO
+    [Key] => 
+    [Default] => user
+    [Extra] => 
+)
+Array
+(
+    [Field] => profile_image
+    [Type] => varchar(255)
+    [Null] => YES
+    [Key] => 
+    [Default] => default-avatar.png
+    [Extra] => 
+)
